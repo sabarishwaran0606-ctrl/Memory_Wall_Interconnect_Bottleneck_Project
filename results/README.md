@@ -1,0 +1,1 @@
+Run `python src/run_all.py` to regenerate all CSV files and charts. The technology values are illustrative assumptions for educational comparison.

@@ -1,0 +1,5 @@
+technology,compute_time_ns,memory_time_ns,total_time_ns,memory_bottleneck_percent,transfer_energy_nj,bandwidth_gbps,security_exposure,signal_integrity
+DDR/DRAM,5000.0,10320.9,15320.9,67.36484149103512,9437.184,51.2,0.75,0.7
+HBM,5000.0,557.225,5557.225,10.027036875418936,4194.304,1024.0,0.58,0.88
+3D-Stacked SRAM/DRAM,5000.0,359.725,5359.725,6.7116316602064465,2883.584,1600.0,0.52,0.93
+Silicon Photonics,5000.0,192.59,5192.59,3.7089390843490433,1835.008,3200.0,0.42,0.96

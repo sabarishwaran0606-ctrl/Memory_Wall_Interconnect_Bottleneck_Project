@@ -1,0 +1,5 @@
+technology,bandwidth_gbps,base_latency_ns,energy_pj_per_bit,interconnect_distance_mm,signal_integrity_factor,security_exposure
+DDR/DRAM,51.2,70,18.0,60,0.70,0.75
+HBM,1024,35,8.0,15,0.88,0.58
+3D-Stacked SRAM/DRAM,1600,22,5.5,3,0.93,0.52
+Silicon Photonics,3200,18,3.5,50,0.96,0.42
